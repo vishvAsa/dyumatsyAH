@@ -32,7 +32,7 @@ PS: To close unnecessary tabs, do as illustrated below:
 ## Syncing fork, notices
 - प्रतिवारं (दीर्घविश्रान्तेः परम् अपि) कार्यारम्भात् प्राक् sync fork इति कुर्यात्।
   - [Syncing your fork](../syncing_fork?githubUserId=XYZ&repo=REPO). 
--  [अन्यत्रोक्तया रीत्या](/dyumatsyAH/prakriyA/proofreading/editing/understand_ask) कार्यारम्भात् प्राक् सन्देशा निरीक्षणीयाः, यथापेक्षं प्रतिक्रियाश् च देयाः। 
+-  [अन्यत्रोक्तया रीत्या](/sanskrit/lekhanam/proofreader/understand_ask/) कार्यारम्भात् प्राक् सन्देशा निरीक्षणीयाः, यथापेक्षं प्रतिक्रियाश् च देयाः। 
 
 ## Sending changes
 - [Sending changes via pull requests (आकर्षणाभ्यर्थन-प्रेषणम्)](../../4_sending-pull-request?githubUserId=XYZ&repo=REPO). <u>SHOULD BE DONE ON EVERY WORK-DAY</u>, after work.
