@@ -1,0 +1,23 @@
++++
+title = "+joshi1004"
++++
+
+GitHub: [joshi1004](https://github.com/joshi1004) · Past contributor (not current team) · Repos: `mahAbhAratam` (83 PRs), `rAmAnujIyam` (24), `rAmAyaNam` (10) · 117 PRs returned by author search (2025-04-30–2026-09-29; 115 merged, 2 closed-unmerged) · No open PR as of 2026-12-13; not active in the last 30 days (last PR 2026-09-29).
+
+_This profile is updated every time an LLM review is ordered by vvasuki: new mistakes are prepended, duplicates merged (one row per mistake), order kept recent-first. Last updated: 2026-12-13._
+
+## Mistakes (recent first)
+
+| Date | PR | Mistake |
+|---|---|---|
+| 2026-08-04 | [mahAbhAratam#150](https://github.com/vishvAsa/mahAbhAratam/pull/150), [#144](https://github.com/vishvAsa/mahAbhAratam/pull/144), [#147](https://github.com/vishvAsa/mahAbhAratam/pull/147) | Correct source not actually checked before submitting: Uṇādi not searched, or the screenshot sent did not contain the claimed form: "हन्त - भवत्या प्रायेणोणादिपाठे नान्विष्टम्, अन्यत्र कुत्रचिद् अन्विष्टं स्यात्।" (#150); "यु-वौ इति भवत्या प्रेषिते चित्रे नास्त्येव। यथामूलम् उट्टङ्कयतु।" (#144). |
+| 2026-08-03 | [mahAbhAratam#150](https://github.com/vishvAsa/mahAbhAratam/pull/150), [#42](https://github.com/vishvAsa/mahAbhAratam/pull/42), [rAmAyaNam#1](https://github.com/vishvAsa/rAmAyaNam/pull/1), [rAmAnujIyam#31](https://github.com/vishvAsa/rAmAnujIyam/pull/31) | Samāsa/compound-boundary analysis and hyphen-space errors: "अत्र द्वित्रापि न समासः।" (#150); "मुक्ति-तद् इति समस्त-पदस्य कोऽर्थो भवति?" (#42); "यद्-दुस्तरं यद्-दुरापं - कथं समस्तपदे?" (rAmAyaNam#1); "समस्तपदे रिक्तावकाशो मा भूत्।" (rAmAnujIyam#31). |
+| 2026-08-03 | [mahAbhAratam#150](https://github.com/vishvAsa/mahAbhAratam/pull/150), [#141](https://github.com/vishvAsa/mahAbhAratam/pull/141), [#144](https://github.com/vishvAsa/mahAbhAratam/pull/144) | Wrong placeholder punctuation (`.`, `.-`, `०`) instead of `॰`/`।`, repeated after prior instruction: "॰ इत्येव प्रयोक्तव्यं सङ्क्षेपार्थय् इति पूर्वम् अप्य् उक्तं ननु?" (#150); "सर्वत्र .-चिह्नस्य स्थाने ।चिह्नम् एवास्तु।" (#141). |
+| 2026-07-20 | [mahAbhAratam#148](https://github.com/vishvAsa/mahAbhAratam/pull/148) | Item left unpolished/unfinished in the PR: "इदम् अपरिष्कृतं न विस्मरणीयम्।" |
+| 2026-06-21 | [mahAbhAratam#147](https://github.com/vishvAsa/mahAbhAratam/pull/147), [#144](https://github.com/vishvAsa/mahAbhAratam/pull/144), [#141](https://github.com/vishvAsa/mahAbhAratam/pull/141), [rAmAnujIyam#31](https://github.com/vishvAsa/rAmAnujIyam/pull/31) | Replies/clarifications off-PR (WhatsApp) or vague; what was changed, screenshot, and extent not stated in the PR, including at the moment `??` was inserted: "चित्रं कुतो न प्रेषितम्? यस्मिन् क्षणे ??चिह्नं स्थाप्यते, तदैव प्रेषणीयम्।" (#141); "वाट्स्याप्पि प्रत्युक्तम्" (#147); replies only after push, never before (rAmAnujIyam#31). |
+| 2026-06-12 | [mahAbhAratam#144](https://github.com/vishvAsa/mahAbhAratam/pull/144), [#141](https://github.com/vishvAsa/mahAbhAratam/pull/141), [#131](https://github.com/vishvAsa/mahAbhAratam/pull/131), [#43](https://github.com/vishvAsa/mahAbhAratam/pull/43) | Fix applied at one place only, not propagated file-wide (no find-sweep): "नैव समीकृतम् - एकत्रोक्तं अन्यत्रापि परिष्कार्यं खलु।" (#144); "एकत्रोक्तं चेत् सर्वत्र परिष्कार्यम्। पुनः परीक्षताम्" (#141); use VSCode find (#43). |
+| 2026-05-27 | [mahAbhAratam#140](https://github.com/vishvAsa/mahAbhAratam/pull/140), [#138](https://github.com/vishvAsa/mahAbhAratam/pull/138), [rAmAyaNam#1](https://github.com/vishvAsa/rAmAyaNam/pull/1) | Extra/unneeded lines or changes in regions that should not be altered, including renumbering already done in the mūla: "इमां पङ्क्तिं निष्कासयतु।" (#140); "अत्र सङ्ख्यापरिष्कारो नापेक्षितः (पूर्वमेव मूलेषु कृत इति।)" (#138); "अयम् मूल-भागो न परिवर्तनीयः।" (rAmAyaNam#1). |
+| 2026-04-27 | [mahAbhAratam#131](https://github.com/vishvAsa/mahAbhAratam/pull/131), [#124](https://github.com/vishvAsa/mahAbhAratam/pull/124) | Mūla transcription not faithful: verse order reversed, blank/duplicated verses, visarga wrong: "विचित्रम् - श्लोकस्य पूर्णतो व्यत्यासः। परश्लोकवच्च। कथम् एतत्?" (#131); "कथम् अत्र श्लोकद्वयं दृश्यते?" (#124). |
+| 2025-07-15 | [mahAbhAratam#42](https://github.com/vishvAsa/mahAbhAratam/pull/42), [rAmAnujIyam#31](https://github.com/vishvAsa/rAmAnujIyam/pull/31) | Markdown conventions: `>` used for non-quotations ("नैतद् उद्धरणम्। अतो >-चिह्नं न स्यात्।"), page numbers/footnotes not preserved ("पृष्ठ-सङ्ख्याः रक्षणीयाः। [[३५०]] इति यथा।"), `##` heading marks outside section headings ("विभागशीर्षिकास्व् एव ##-चिह्नम्।", rAmAnujIyam#31). |
+
+Back to [प्रोफ़ाइलानि](..)
