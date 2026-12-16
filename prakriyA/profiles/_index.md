@@ -44,7 +44,7 @@ _Aggregated across the current team's individual profiles (past contributors' pa
 
 ## General errors (all contributors)
 
-_Maintainer complaints collated from PR comments; mirrors the "General errors" section of the `review` skill and is kept in sync with it on every profile update. Last updated: 2026-12-16._
+_Maintainer complaints collated from PR comments. This is the single canonical list (the `review` skill refers here); updated together with the profiles on every review. Last updated: 2026-12-16._
 
 - **Continuing without correction**: after correction requests, the contributor keeps working/sends more PRs instead of fixing, reporting, and awaiting vvasuki's permission when explicitly required (`मद्-अनुज्ञाम् प्रतीक्षताम्` — Kishor #511/#504, Vidyadhar #509, Shruti #361, Mrunal #192).
 - **Fixing only the flagged spot**: maintainer repeatedly clarifies सर्वत्र means *also* everywhere else similar, and demands a full re-check + report (`एवम् अन्यत्रापि`, Mrunal #192, Kishor #511, Shruti #361/#369).
