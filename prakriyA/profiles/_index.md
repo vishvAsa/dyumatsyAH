@@ -44,7 +44,7 @@ _Aggregated across the current team's individual profiles (past contributors' pa
 
 ## General errors (all contributors)
 
-_Maintainer complaints collated from PR comments. This is the single canonical list (the `review` skill refers here); updated together with the profiles on every review. Last updated: 2026-12-17._
+_Maintainer complaints collated from PR comments. This is the single canonical list (the `review` skill refers here); updated together with the profiles on every review. Last updated: 2026-12-19 (through rAmAnujIyam#518)._
 
 - **Continuing without correction**: after correction requests, the contributor keeps working/sends more PRs instead of fixing, reporting, and awaiting vvasuki's permission when explicitly required (`मद्-अनुज्ञाम् प्रतीक्षताम्` — Kishor #511/#504, Vidyadhar #509, Shruti #361, Mrunal #192); likewise starting new PR work before replying to old-thread comments (Kishor Discussions #27 / vedAH_yajuH#930–#933).
 - **Fixing only the flagged spot**: maintainer repeatedly clarifies सर्वत्र means *also* everywhere else similar, and demands a full re-check + report (`एवम् अन्यत्रापि`, Mrunal #192, Kishor #511, Shruti #361/#369).
@@ -62,7 +62,7 @@ _Maintainer complaints collated from PR comments. This is the single canonical l
 
 ## Agent review mistakes & calibration notes
 
-_Cross-contributor false positives and calibration rules learned from past agent reviews (for per-contributor cases see each contributor's profile). Last updated: 2026-12-17._
+_Cross-contributor false positives and calibration rules learned from past agent reviews (for per-contributor cases see each contributor's profile). Last updated: 2026-12-19 (through rAmAnujIyam#518)._
 
 - **Never flag untouched sibling commentaries (`व्याख्यानान्तरम्`)**: check which `<details>` commentary block(s) the PR actually edits in each file; do not flag unresolved `[[OLD|NEW]]` or `(यान्त्रिक-पाठः)` inside other, untouched commentaries in the same file ([kishorsharma77](kishorsharma77), `rAmAnujIyam#515`, 2026-12-17).
 - **Do not assert literal-print punctuation quirks (`!।`, `?!`) as typos without the scan**: phrase them as "verify against the source scan" ([kishorsharma77](kishorsharma77), `rAmAnujIyam#515`, 2026-12-17).
