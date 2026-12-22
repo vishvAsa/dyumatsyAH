@@ -2,14 +2,15 @@
 title = "+ShrutiShidhaye"
 +++
 
-GitHub: [ShrutiShidhaye](https://github.com/ShrutiShidhaye) · Team: `dyumatsyah` (current) · Repos: `purANam_vaiShNavam` (Bhāgavata 10b `sarva-prastutiH`) · PRs in org: 170 (as of 2026-12-13). Open PR: [#370](https://github.com/vishvAsa/purANam_vaiShNavam/pull/370) (created 2026-12-13, unreviewed).
+GitHub: [ShrutiShidhaye](https://github.com/ShrutiShidhaye) · Team: `dyumatsyah` (current) · Repos: `purANam_vaiShNavam` (Bhāgavata 10b `sarva-prastutiH`) · PRs in org: 170 (as of 2026-12-13). Open PR: [#370](https://github.com/vishvAsa/purANam_vaiShNavam/pull/370) (created 2026-12-13, reviewed 2026-12-16 by vvasuki, awaiting reply/fix).
 
-_This profile is updated every time an LLM review is ordered by vvasuki: new mistakes are prepended, duplicates merged (one row per mistake), order kept recent-first. Last updated: 2026-12-13 (deepened to past 20 PRs)._
+_This profile is updated every time an LLM review is ordered by vvasuki: new mistakes are prepended, duplicates merged (one row per mistake), order kept recent-first. Last updated: 2026-12-22 (updated through purANam_vaiShNavam#370 review)._
 
 ## Mistakes (recent first)
 
 | Date | PR | Mistake |
 |---|---|---|
+| 2026-12-16 | [purANam_vaiShNavam#370](https://github.com/vishvAsa/purANam_vaiShNavam/pull/370) | Duplicate footnote labels: `[^m107]`/`[^m108]`/`[^m109]` reused at verse 59 with different definitions already at verse 53 (`:6863` etc.) — "द्वि-परिभाषा मा भूत्; नूतनैः लेबलैः पुनः सङ्ख्यियताम्।" |
 | 2026-12-11 | [purANam_vaiShNavam#369](https://github.com/vishvAsa/purANam_vaiShNavam/pull/369) | Compound analysis (vigraha) not supplied when asked, and quotation markup wrong: "यद्-वाञ्छया इति समस्तपदम्। कथम् इति वदतु। विग्रहवाक्यम् अपि।"; "स्याद् इति - इतीति नोद्धरणाङ्गम्। अतो न स्थूलाक्षरता। एवम् अन्यत्रापि शोधयतु।" |
 | 2026-12-05 | [purANam_vaiShNavam#365](https://github.com/vishvAsa/purANam_vaiShNavam/pull/365), [#360](https://github.com/vishvAsa/purANam_vaiShNavam/pull/360), [#351](https://github.com/vishvAsa/purANam_vaiShNavam/pull/351) | Promise-replies instead of inserting the fix, vague "done" reports not stating what was actually done (incl. whether an instructed footnote addition was made): "किं कृतवतीति स्पष्टतया वक्तव्यम्। ‘प्रथमचित्रपाठं च पादटिप्पन्यां योजयतु।’ इति कृतम्?" (#365); "स्थापयित्वा प्रतिवाच्यम्, न प्रतिज्ञा लेख्या।" (#360); "किं कृतवती? न किमप्य् अत्र व्यत्यसितम्।" (#351). |
 | 2026-12-05 | [purANam_vaiShNavam#365](https://github.com/vishvAsa/purANam_vaiShNavam/pull/365), [#360](https://github.com/vishvAsa/purANam_vaiShNavam/pull/360), [#356](https://github.com/vishvAsa/purANam_vaiShNavam/pull/356) | `[[??]]` without the source image, doubt not posted/linked in dyumatsyAH Discussions Q&A, and multiple doubts conflated in one thread: "??चिह्नं स्थापयित्वा चित्रं कुतो न प्रेषितम्?" (#365); "क्व प्रेषितम्? सङ्केतं दर्शयतु। …/discussions/categories/q-a इत्यत्र न दृश्यते" (#365); protocol demanded: fresh thread per pratipraśna, follow the second image, first image's reading into a footnote (#365); "चित्रं कुतो न प्रेषितम्?" (#356). |
