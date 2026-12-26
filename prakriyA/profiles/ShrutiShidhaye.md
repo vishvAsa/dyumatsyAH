@@ -2,9 +2,9 @@
 title = "+ShrutiShidhaye"
 +++
 
-GitHub: [ShrutiShidhaye](https://github.com/ShrutiShidhaye) · Team: `dyumatsyah` (current) · Repos: `purANam_vaiShNavam` (Bhāgavata 10b `sarva-prastutiH`) · PRs in org: 170 (as of 2026-12-13). Open PR: [#370](https://github.com/vishvAsa/purANam_vaiShNavam/pull/370) (created 2026-12-13, reviewed 2026-12-16 by vvasuki, awaiting reply/fix).
+GitHub: [ShrutiShidhaye](https://github.com/ShrutiShidhaye) · Team: `dyumatsyah` (current) · Repos: `purANam_vaiShNavam` (Bhāgavata 10b `sarva-prastutiH`) · PRs in org: 170+ · Latest activity: [#370](https://github.com/vishvAsa/purANam_vaiShNavam/pull/370) (merged 2026-12-26).
 
-_This profile is updated every time an LLM review is ordered by vvasuki: new mistakes are prepended, duplicates merged (one row per mistake), order kept recent-first. Last updated: 2026-12-22 (updated through purANam_vaiShNavam#370 review)._
+_This profile is updated every time an LLM review is ordered by vvasuki: new mistakes are prepended, duplicates merged (one row per mistake), order kept recent-first. Last updated: 2026-12-26 (updated through purANam_vaiShNavam#370 merge)._
 
 ## Mistakes (recent first)
 
