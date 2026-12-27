@@ -69,6 +69,7 @@ _Cross-contributor false positives and calibration rules learned from past agent
 - **Do not assert literal-print quirks (`!।`, `?!`, `=`, unusual gloss forms) as typos without the scan**: phrase them as "verify against the source scan" ([kishorsharma77](kishorsharma77), `rAmAnujIyam#515`, `#519`, 2026-12-22).
 - **Always re-check the latest `headRefOid` commits before finalizing/submitting** a pending review ([kishorsharma77](kishorsharma77), `rAmAnujIyam#515`, 2026-12-17).
 - **Known sanctioned patterns (do not flag)**: scripture-citation renumbering/transplants ([kishorsharma77](kishorsharma77), `#513`); mid-word and span-surrounding critical-apparatus footnote refs in `bhAgavatam` ([ShrutiShidhaye](ShrutiShidhaye), `#370`).
-- **Maintainer-edited/deleted draft findings**: see [kishorsharma77](kishorsharma77) (`#513`) and [Vidyadharbhat](Vidyadharbhat) (`#514`) before reviewing their PRs.
+- **Maintainer-edited/deleted draft findings**: see [kishorsharma77](kishorsharma77) (`#513`) and [Vidyadharbhat](Vidyadharbhat) (`#514`, `#523`) before reviewing their PRs.
+- **Triple `""` bookmark in Vidyadharbhat PRs**: Vidyadhar intentionally uses three `""` lines (`""\n""\n""`) to mean *"I've only proofread until here"* — never flag them as OCR junk ([Vidyadharbhat](Vidyadharbhat), `rAmAnujIyam#523`, 2026-12-27).
 
 Back to [प्रोफ़ाइलानि](..)

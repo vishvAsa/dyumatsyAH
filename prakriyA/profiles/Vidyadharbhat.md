@@ -24,4 +24,10 @@ _This profile is updated every time an LLM review is ordered by vvasuki: new mis
 
 Note (2026-12-26): on [#520](https://github.com/vishvAsa/rAmAnujIyam/pull/520), the maintainer posted 2 agent comments (lines 9065, 9063) and dropped the draft comment on line 9317 (`[यान्त्रिकम्]` stripped prematurely while `""` / `[[OLD|NEW]]` / `[[P016]]` remained); that unposted finding is excluded above. Note (2026-12-22): on [#517](https://github.com/vishvAsa/rAmAnujIyam/pull/517), the maintainer posted 3 agent footnote findings (lines 3102, 3585, 6870) and dropped the draft comment on line 4388 (`[^3_3]` unused def — already discussed directly); that unposted finding is excluded above. Earlier (2026-12-13): the maintainer manually deleted 4 agent inline comments on #514 (on `अष्टू अल्लदॆ`, `पारमार्थ्य/शोधनाधिकार`, `चक्राळ्वारवतारवागि`, `ब्रह्म-ज्ञान/वैयमॆल्लां/मैमेलिद्द`) and edited another to "तम्मगळ अनुभववन्नु" — those withdrawn findings are excluded above and not counted as mistakes. The agent review body was otherwise left unchanged.
 
+## Agent review mistakes & calibration notes (recent first)
+
+| Date | PR | Agent mistake & calibration rule |
+|---|---|---|
+| 2026-12-27 | [rAmAnujIyam#523](https://github.com/vishvAsa/rAmAnujIyam/pull/523) | **Flagged triple `""` lines as OCR junk / incomplete block**: Vidyadhar intentionally uses three `""` lines (`""\n""\n""`) to mean *"I've only proofread until here"*. **Rule:** never flag triple `""` bookmarks in Vidyadhar's PRs as OCR junk or complain about unproofread text below them (removed comment `5066717827`). |
+
 Back to [प्रोफ़ाइलानि](..)
