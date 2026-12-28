@@ -28,6 +28,7 @@ Note (2026-12-26): on [#520](https://github.com/vishvAsa/rAmAnujIyam/pull/520), 
 
 | Date | PR | Agent mistake & calibration rule |
 |---|---|---|
+| 2026-12-28 | [rAmAnujIyam#523](https://github.com/vishvAsa/rAmAnujIyam/pull/523) | **Clipped quote (`...हागॆ`), unexplained indentation jargon, and print quirks**: Vidyadhar replied *"नावगतवान् किं करणीयमिति"* to `:6914 (...हागॆ)` and `शून्य-स्पेस्`, and posted book screenshots confirming `बहु-कष्टतरवदद्दु` and `मन्त्रिराज-पद-स्तोत्रं.` appear literally in the print. **Rule:** quote 3+ words when locating passages and give concrete examples/doc links for formatting fixes (see `review` skill step 8). |
 | 2026-12-27 | [rAmAnujIyam#523](https://github.com/vishvAsa/rAmAnujIyam/pull/523) | **Flagged triple `""` lines as OCR junk / incomplete block**: Vidyadhar intentionally uses three `""` lines (`""\n""\n""`) to mean *"I've only proofread until here"*. **Rule:** never flag triple `""` bookmarks in Vidyadhar's PRs as OCR junk or complain about unproofread text below them (removed comment `5066717827`). |
 
 Back to [प्रोफ़ाइलानि](..)
