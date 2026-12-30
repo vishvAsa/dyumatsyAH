@@ -19,18 +19,19 @@ Proofreader/contributor profiles for the dyumatsyAH team and past contributors (
 
 ## Overall team error profile
 
-_Aggregated across the current team's individual profiles (past contributors' pages are linked above for detail). One row per mistake type, ordered by the most recent occurrence; updated together with the individual pages every time an LLM review is ordered. Last updated: 2026-12-27 (through rAmAnujIyam#521, #522 & purANam_vaiShNavam#370)._
+_Aggregated across the current team's individual profiles (past contributors' pages are linked above for detail). One row per mistake type, ordered by the most recent occurrence; updated together with the individual pages every time an LLM review is ordered. Last updated: 2026-12-30 (through rAmAnujIyam#525 & purANam_vaiShNavam#372)._
 
 | Latest | Mistake (who) | Evidence PRs |
 |---|---|---|
+| 2026-12-29 | **Page markers `[[P…]]` renumbered, duplicated, disordered, misread, or placed mid-sentence / mid-verse / on `<summary>`** instead of at paragraph breaks (kishorsharma77, Vidyadharbhat) | rAmAnujIyam#525, #522, #521, #520, #519, #518, #515, #514, #513 |
+| 2026-12-29 | **Bold (`sthūlatā`) pratīka markup stripped** from commentary lemmata (ShrutiShidhaye) | purANam_vaiShNavam#372, #370, #360 |
+| 2026-12-29 | **Bulk/regex over-correction & moved/residual OCR typos** producing garbled words across files; stray `\|` / `? ।` instead of `।`; fix applied only at the flagged spot instead of सर्वत्र (kishorsharma77, ShrutiShidhaye, mrunaldatar) | rAmAnujIyam#525, #522, #519, #504, #511, #513, #515; purANam_vaiShNavam#370, #360, #361; mahAbhAratam#192 |
+| 2026-12-29 | **Hyphen / space / sandhi / anusvāra / footnote-placement mishandling**: space inside samāsa, hyphen outside samāsa, after upasarga, or with finite verb, diphthong split across `-`, missing comma space / stray `"` / `<summary>` newlines, wrong sandhi split, comma where no sandhi, mid-word footnote ref (kishorsharma77, ShrutiShidhaye, Vidyadharbhat, mrunaldatar) | rAmAnujIyam#525, #522, #520, #519, #517, #515, #513, #511, #481, #475; purANam_vaiShNavam#372, #370, #360, #361; mahAbhAratam#176, #187, #192, #195 |
+| 2026-12-29 | **Unresolved markup left standing + junk lines** (`""`, `[[OLD\|NEW]]`, `\|`-separated double readings) or wrongly resolved `[[OLD\|NEW]]` (Vidyadharbhat, kishorsharma77) | rAmAnujIyam#525, #521, #517, #514, #513, #511, #510, #509, #504 |
+| 2026-12-29 | **Provenance tags `[यान्त्रिकम्]` / `(यान्त्रिक-पाठः)`** removed prematurely or left against instruction (Vidyadharbhat, kishorsharma77, mrunaldatar) | rAmAnujIyam#525, #521, #513, #514, #515; mahAbhAratam#192 |
+| 2026-12-29 | **Abbreviation/letter slips**: `॰` confused with `०`; `ळ` dropped from Dravidian names (kishorsharma77) | rAmAnujIyam#525, #511 |
 | 2026-12-26 | **Footnote labels broken**: duplicate `[^n]:` / `[^m…]` definitions, unused definitions without inline refs, dangling refs / `:`-spacing slips after renumbering/moving (kishorsharma77, Vidyadharbhat, ShrutiShidhaye) | rAmAnujIyam#522, #521, #519, #517, #518, #515, #513, #475; purANam_vaiShNavam#370 |
-| 2026-12-26 | **Page markers `[[P…]]` renumbered, duplicated, disordered, misread, or placed mid-sentence / wrong section** instead of at paragraph breaks (kishorsharma77, Vidyadharbhat) | rAmAnujIyam#522, #521, #520, #519, #518, #515, #514, #513 |
 | 2026-12-26 | **Content deleted, moved, truncated, or reordered** without necessity (lines, colophons, insertions), and not noticed because only VSCode was checked, not GitHub *Files changed* (Vidyadharbhat, kishorsharma77, mrunaldatar) | rAmAnujIyam#521, #505, #509, #511, #513; mahAbhAratam#192 |
-| 2026-12-26 | **Provenance tags `[यान्त्रिकम्]` / `(यान्त्रिक-पाठः)`** removed prematurely or left against instruction (Vidyadharbhat, kishorsharma77, mrunaldatar) | rAmAnujIyam#521, #513, #514, #515; mahAbhAratam#192 |
-| 2026-12-26 | **Unresolved markup left standing + junk lines** (`""`, `[[OLD\|NEW]]`) or wrongly resolved `[[OLD\|NEW]]` (Vidyadharbhat, kishorsharma77) | rAmAnujIyam#521, #517, #514, #513, #511, #510, #509, #504 |
-| 2026-12-26 | **Bold (`sthūlatā`) pratīka markup stripped** from commentary lemmata (ShrutiShidhaye) | purANam_vaiShNavam#370, #360 |
-| 2026-12-26 | **Bulk/regex over-correction & moved OCR typos** producing garbled words across files; stray `\|` instead of `।`; fix applied only at the flagged spot instead of सर्वत्र (kishorsharma77, ShrutiShidhaye, mrunaldatar) | rAmAnujIyam#522, #519, #504, #511, #513, #515; purANam_vaiShNavam#370, #360, #361; mahAbhAratam#192 |
-| 2026-12-26 | **Hyphen / space / sandhi / anusvāra mishandling**: space inside samāsa, hyphen outside samāsa, after upasarga, or with finite verb, diphthong split across `-`, missing comma space / stray `"` / `<summary>` newlines, wrong sandhi split, comma where no sandhi (kishorsharma77, ShrutiShidhaye, Vidyadharbhat, mrunaldatar) | rAmAnujIyam#522, #520, #519, #517, #515, #513, #511, #481, #475; purANam_vaiShNavam#370, #360, #361; mahAbhAratam#176, #187, #192, #195 |
 | 2026-12-21 | **Long-quotation `> ` markup stripped or omitted** (kishorsharma77, Vidyadharbhat) | rAmAnujIyam#517, #513, #489 |
 | 2026-12-19 | **Doubt protocol breached**: doubtful readings with no `[[??]]`/`?` or without the source image visible in the PR thread; doubt not posted in Discussions Q&A (Vidyadharbhat, ShrutiShidhaye, kishorsharma77, mrunaldatar) | rAmAnujIyam#517, #514, #510, #505, #504, #495, #491; purANam_vaiShNavam#365, #360, #356; mahAbhAratam#192 |
 | 2026-12-16 | **Proceeding without answering earlier threads / maintainer permission** after corrections were demanded (kishorsharma77, ShrutiShidhaye, mrunaldatar) | vedAH_yajuH#967, #968; rAmAnujIyam#504, #511, #513; purANam_vaiShNavam#360, #361; mahAbhAratam#192 |
@@ -38,7 +39,6 @@ _Aggregated across the current team's individual profiles (past contributors' pa
 | 2026-12-11 | **Maintainer questions left unanswered** / promise-replies without inserting the fix (ShrutiShidhaye, mrunaldatar) | purANam_vaiShNavam#351, #360, #365, #369; mahAbhAratam#192 |
 | 2026-12-11 | **Blind copying of machine/OCR/old-print text** or of the maintainer's own words without understanding; false excuse of "copy exactly as in the book" (mrunaldatar, ShrutiShidhaye) | mahAbhAratam#187, #189, #191, #192, #195; purANam_vaiShNavam#360 |
 | 2026-12-11 | **Compound analysis (vigraha) not supplied**; `iti` wrongly bolded in quotation markup (ShrutiShidhaye) | purANam_vaiShNavam#369 |
-| 2026-12-11 | **Abbreviation/letter slips**: `॰` confused with `०`; `ळ` dropped from Dravidian names (kishorsharma77) | rAmAnujIyam#511 |
 | 2026-11-27 | **Additions beyond the mūla** and other-edition readings asserted without showing them (ShrutiShidhaye) | purANam_vaiShNavam#348, #360, #361 |
 | 2026-11-16 | **Sync loss (signature fault)**: editing a stale fork overwrote the maintainer's own committed edits (ShrutiShidhaye; also Vidyadharbhat) | purANam_vaiShNavam#351, #360; rAmAnujIyam#509 |
 | 2026-11-14 | **Claiming "परिष्कृतम्" without sending a PR**; ignoring communicated instructions (kishorsharma77) | rAmAnujIyam#455, #458 |
@@ -63,10 +63,10 @@ _Maintainer complaints collated from PR comments. This is the single canonical l
 
 ## Agent review mistakes & calibration notes
 
-_Cross-contributor false positives and calibration rules learned from past agent reviews (for per-contributor cases see each contributor's profile). Last updated: 2026-12-26 (through rAmAnujIyam#519, #520 & purANam_vaiShNavam#370)._
+_Cross-contributor false positives and calibration rules learned from past agent reviews (for per-contributor cases see each contributor's profile). Last updated: 2026-12-30 (through rAmAnujIyam#525)._
 
 - **Never flag untouched sibling commentaries (`व्याख्यानान्तरम्`)**: check which `<details>` commentary block(s) the PR actually edits in each file; do not flag unresolved `[[OLD|NEW]]` or `(यान्त्रिक-पाठः)` inside other, untouched commentaries in the same file ([kishorsharma77](kishorsharma77), `rAmAnujIyam#515`, 2026-12-17).
-- **Do not assert literal-print quirks (`!।`, `?!`, `=`, unusual gloss forms) as typos without the scan**: phrase them as "verify against the source scan" ([kishorsharma77](kishorsharma77), `rAmAnujIyam#515`, `#519`, 2026-12-22).
+- **Do not assert literal-print quirks (`!।`, `?!`, `=`, unusual gloss forms) as typos without the scan**, and do not suggest changing `च`-conjoined singulars (`सञ्जातौ कोपाग्निर्विरहाग्निश्च`) into a dual dvandva; cross-check `ऽनगागत्य`-style OCR against English translations when available ([kishorsharma77](kishorsharma77), `rAmAnujIyam#515`, `#519`, `#525`, 2026-12-30).
 - **Always re-check the latest `headRefOid` commits before finalizing/submitting** a pending review ([kishorsharma77](kishorsharma77), `rAmAnujIyam#515`, 2026-12-17).
 - **Known sanctioned patterns (do not flag)**: scripture-citation renumbering/transplants ([kishorsharma77](kishorsharma77), `#513`); mid-word and span-surrounding critical-apparatus footnote refs in `bhAgavatam` ([ShrutiShidhaye](ShrutiShidhaye), `#370`).
 - **Maintainer-edited/deleted draft findings**: see [kishorsharma77](kishorsharma77) (`#513`) and [Vidyadharbhat](Vidyadharbhat) (`#514`, `#523`) before reviewing their PRs.
